@@ -1,0 +1,4 @@
+[2026-12-28T13:41:34.427Z][INFO] Command-line: 'C:\\Program Files\\Unity\\Hub\\Editor\\6000.6.7f1\\Editor\\Data\\Resources\\PackageManager\\Server\\UnityPackageManager.exe' server -s 10468 --ipc-path Unity-Upm-10468 -l 2 --log-file C:\\Code\\GameDev\\FireWork\\Firework/Logs/upm.log
+[2026-12-28T13:41:34.455Z][INFO] IPC server started (IPC path=Unity-Upm-10468).
+[2026-12-28T13:41:34.455Z][INFO] Hint: To connect to this UPM instance, launch Unity with the command-line parameter -upmIpcPath Upm-10468.
+[2026-12-28T13:41:44.557Z][INFO] Shutting down UnityPackageManager.exe: parent process [10468] is no longer running.
